@@ -5,5 +5,5 @@ Iteración 1:
 Iteración 2: 
 * Lograr que el juego sea multijugador y que se conecte a una red. 
 
-Iteración 4: 
+Iteración 3: 
 * Lograr que se lleve un puntaje para ver quién es el ganador al final de la partida.
