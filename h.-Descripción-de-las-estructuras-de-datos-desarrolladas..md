@@ -2,12 +2,18 @@ Para este proyecto se utilizan listas simplemente enlazadas para manipular datos
 
 1. Lista de Figuras:
 
-Esta lista simple es usada para pintar o rellenar las figuras creadas por los jugadores y así marcar bien los puntos y el progreso del juego.
+Esta lista simple es usada para pintar o rellenar las figuras creadas por los jugadores y así marcar bien los puntos y el progreso del juego. En ella se almacenan todas las figuras creadas que luego se vuelven a pintar cuando se mandan por el servidor.
 
 2. Lista de Cuadros:
 
-Esta lista simple es usada para 
+Esta lista simple es usada para guardar los vertices de cada cuadro que se va creando con sus coordenadas en "x" y "y" de dichos vertices.
 
-3. Lista de lista de Cuadros
-4. Lista de Vertices
+3. Lista de lista de Cuadros:
+
+Esta lista almacena la lista de cuadros usándolo como si fuera un nodo y lista al mismo tiempo, esto para guardar todos los vertices almacenados de cada cuadro y así poder trabajar con estos datos de una manera más ordenada y eficiente sin necesidad de usar "arrays".
+
+4. Lista de Vertices:
+
+
+
 5. Lista de Lineas
