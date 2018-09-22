@@ -8,4 +8,4 @@ La interfaz require de una clase Main para ser ejecutada, y así poder jugar com
 
 - Clase "wraper" o envoltorio:
 
-Esta claser "wraper" o envoltorio se implementa en la clase "Boton" y se usa haciendo herencia de la clase "Button" de JavaFX para crear un propio botón el cual posea más atributos y métodos que el botón original, así poder crear funcionalidades variadas, por ejemplo el poder crear botones de manera iterativa con un "while" y que cada botón pueda ser instanseado con sus respectivos atributos.
+Esta claser "wraper" o envoltorio se implementa en la clase "Boton" del cliente, se usa haciendo herencia de la clase "Button" de JavaFX para crear un propio botón el cual posea más atributos y métodos que el botón original, así poder crear funcionalidades variadas. Por ejemplo el poder crear botones de manera iterativa con un "while" y que cada botón pueda ser instanseado con sus respectivos atributos.
