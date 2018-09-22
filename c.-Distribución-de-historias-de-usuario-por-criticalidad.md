@@ -1,1 +1,1 @@
-Hola
+![](https://github.com/JoseDavidSS/Dots/blob/master/images/Criticalidad.png)
