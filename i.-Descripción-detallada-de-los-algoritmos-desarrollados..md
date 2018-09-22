@@ -9,3 +9,7 @@ La interfaz require de una clase Main para ser ejecutada, y así poder jugar com
 - Clase "wraper" o envoltorio:
 
 Esta claser "wraper" o envoltorio se implementa en la clase "Boton" del cliente, se usa haciendo herencia de la clase "Button" de JavaFX para crear un propio botón el cual posea más atributos y métodos que el botón original, así poder crear funcionalidades variadas. Por ejemplo el poder crear botones de manera iterativa con un "while" y que cada botón pueda ser instanseado con sus respectivos atributos.
+
+- Clase Server:
+
+La clase consiste en la creación de un servidor en los puertos 10000 y 10001. El servidor creado en el puerto 10000 está destinado a enviarle la información del juego a cada jugador activo, esto con el fin de que el jugador pueda actualizar el estado del juego después de cada turno. El servidor en el puerto 10001 esta destinado a verificar y meter en la cola a los jugadores que están jugando, esto con el fin de recibir la información del turno. Cada información intercambiada entre el servidor y el cliente es serializada en formato Json. Después de cada interacción se cierra el socket
