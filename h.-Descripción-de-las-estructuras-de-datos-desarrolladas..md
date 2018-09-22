@@ -12,9 +12,9 @@ Esta lista simple es usada para guardar los vertices de cada cuadro que se va cr
 
 Esta lista almacena la lista de cuadros usándolo como si fuera un nodo y lista al mismo tiempo, esto para guardar todos los vertices almacenados de cada cuadro y así poder trabajar con estos datos de una manera más ordenada y eficiente sin necesidad de usar "arrays". Esto se usa para elaborar la malla de juego desde el Server.
 
-- Lista de Vertices:
+- Lista de Vértices:
 
-Esta lista simple es utilizada para almacenar los vertices que conforman la malla de jeugo y así verificar si se pueden hacer líneas o no en los puntos seleccionados por el jugador en su turno.
+Esta lista simple es utilizada para almacenar los vértices que conforman la malla de juego y así verificar si se pueden hacer líneas o no en los puntos seleccionados por el jugador en su turno.
 
 - Lista de Lineas:
 
