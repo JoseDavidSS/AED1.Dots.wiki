@@ -1,1 +1,1 @@
-![](https://github.com/JoseDavidSS/Dots/blob/master/Captura1.PNG)
+![](https://github.com/JoseDavidSS/Dots/blob/master/Tareas.PNG)
